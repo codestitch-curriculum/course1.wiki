@@ -21,5 +21,5 @@ then for each pad assignment add something like:
 ```
 
 * `data-remodal-target` is on `a` tag and needs to match `data-remodal-id`
-* `data-remodal-id` on your modal `div` which has `class=remodal`
+* `data-remodal-id` is on your modal `div` which has `class=remodal`
 * in example above the modal id is `exercise1`. If you add another assignment use a different name like `exercise2`, etc.
